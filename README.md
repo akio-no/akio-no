@@ -66,12 +66,7 @@
 
 ### `~/stats`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akio-no&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akio-no&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
-<br />
+---
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=akio-no&label=VIEWS&color=7aa2f7&style=flat-square" alt="Profile views" />
